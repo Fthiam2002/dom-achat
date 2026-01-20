@@ -1,0 +1,91 @@
+.like-btn {
+  color: gray;
+  cursor: pointer;
+}
+
+.like-btn.liked {
+  color: red;
+}
+
+.cart-item {
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.cart-item {
+  background-color: #f9f9f9;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+.cart-container {
+  max-width: 800px;
+  margin: auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f8f9ff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+.plus-btn,
+.minus-btn {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.plus-btn:hover,
+.minus-btn:hover {
+  background-color: #574fd6;
+}
+
+.like-btn {
+  font-size: 22px;
+  cursor: pointer;
+  color: #ccc;
+}
+
+.like-btn.liked {
+  color: red;
+}
+
+
+.delete-btn {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #e84141;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+  margin-top: 20px;
+}

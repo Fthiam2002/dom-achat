@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panier d'achat</title>
+
+    <!-- CSS fourni -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icônes cœur (Font Awesome) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <h1>Mon Panier</h1>
+
+    <div class="cart-container">
+      <!-- ARTICLE 1 -->
+      <div class="cart-item">
+        <span class="item-name">Chaussures</span>
+        <span class="price">50</span> €
+
+        <div class="quantity-controls">
+          <button class="minus-btn">-</button>
+          <span class="quantity">1</span>
+          <button class="plus-btn">+</button>
+        </div>
+
+        <i class="fa-solid fa-heart like-btn"></i>
+        <button class="delete-btn">Supprimer</button>
+      </div>
+
+      <!-- ARTICLE 2 -->
+      <div class="cart-item">
+        <span class="item-name">Sac</span>
+        <span class="price">30</span> €
+
+        <div class="quantity-controls">
+          <button class="minus-btn">-</button>
+          <span class="quantity">1</span>
+          <button class="plus-btn">+</button>
+        </div>
+
+        <i class="fa-solid fa-heart like-btn"></i>
+        <button class="delete-btn">Supprimer</button>
+      </div>
+
+      <!-- ARTICLE 3 -->
+      <div class="cart-item">
+        <span class="item-name">Montre</span>
+        <span class="price">70</span> €
+
+        <div class="quantity-controls">
+          <button class="minus-btn">-</button>
+          <span class="quantity">1</span>
+          <button class="plus-btn">+</button>
+        </div>
+
+        <i class="fa-solid fa-heart like-btn"></i>
+        <button class="delete-btn">Supprimer</button>
+      </div>
+    </div>
+
+    <h2>Total : <span id="total-price">0</span> €</h2>
+
+    
+    <script src="script.js"></script>
+  </body>
+</html>
